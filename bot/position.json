@@ -1,6 +1,6 @@
 {
-  "holding": true,
-  "size": 0.002,
-  "entry_price": 7231950.5,
-  "entry_time": "2026-12-15T13:56:39.226045+09:00"
+  "holding": false,
+  "size": 0.0,
+  "entry_price": 0.0,
+  "entry_time": ""
 }
